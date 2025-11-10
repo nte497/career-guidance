@@ -1,0 +1,80 @@
+[debug] [2025-10-27T21:02:12.131Z] ----------------------------------------------------------------------
+[debug] [2025-10-27T21:02:12.134Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Administrator\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-10-27T21:02:12.135Z] CLI Version:   14.22.0
+[debug] [2025-10-27T21:02:12.135Z] Platform:      win32
+[debug] [2025-10-27T21:02:12.135Z] Node Version:  v22.18.0
+[debug] [2025-10-27T21:02:12.136Z] Time:          Mon Oct 27 2025 14:02:12 GMT-0700 (Pacific Daylight Time)
+[debug] [2025-10-27T21:02:12.136Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\Administrator\Desktop\career
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2025-10-27T21:05:32.172Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-10-27T21:05:32.173Z] > authorizing via signed-in user (ntemajobo@gmail.com)
+[debug] [2025-10-27T21:05:32.175Z] Checked if tokens are valid: true, expires at: 1761602484336
+[debug] [2025-10-27T21:05:32.176Z] Checked if tokens are valid: true, expires at: 1761602484336
+[debug] [2025-10-27T21:05:32.178Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2025-10-27T21:05:42.530Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-10-27T21:05:42.531Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] 
+=== Dataconnect Setup
+[debug] [2025-10-27T21:06:51.686Z] Checked if tokens are valid: true, expires at: 1761602484336
+[debug] [2025-10-27T21:06:51.687Z] Checked if tokens are valid: true, expires at: 1761602484336
+[debug] [2025-10-27T21:06:51.688Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/platform-1895a/billingInfo [none]
+[debug] [2025-10-27T21:06:53.762Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/platform-1895a/billingInfo 200
+[debug] [2025-10-27T21:06:53.763Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/platform-1895a/billingInfo {"name":"projects/platform-1895a/billingInfo","projectId":"platform-1895a","billingAccountName":"","billingEnabled":false}
+[info] i  dataconnect: ensuring required API firebasedataconnect.googleapis.com is enabled... 
+[debug] [2025-10-27T21:06:53.767Z] Checked if tokens are valid: true, expires at: 1761602484336
+[debug] [2025-10-27T21:06:53.767Z] Checked if tokens are valid: true, expires at: 1761602484336
+[info] i  dataconnect: ensuring required API sqladmin.googleapis.com is enabled... 
+[debug] [2025-10-27T21:06:53.770Z] Checked if tokens are valid: true, expires at: 1761602484336
+[debug] [2025-10-27T21:06:53.770Z] Checked if tokens are valid: true, expires at: 1761602484336
+[debug] [2025-10-27T21:06:53.771Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/platform-1895a/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-10-27T21:06:53.771Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/platform-1895a/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/platform-1895a
+[debug] [2025-10-27T21:06:53.775Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/platform-1895a/services/sqladmin.googleapis.com [none]
+[debug] [2025-10-27T21:06:53.776Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/platform-1895a/services/sqladmin.googleapis.com x-goog-quota-user=projects/platform-1895a
+[debug] [2025-10-27T21:06:56.186Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/platform-1895a/services/sqladmin.googleapis.com 200
+[debug] [2025-10-27T21:06:56.187Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/platform-1895a/services/sqladmin.googleapis.com [omitted]
+[warn] !  dataconnect: missing required API sqladmin.googleapis.com. Enabling now... 
+[debug] [2025-10-27T21:06:56.190Z] Checked if tokens are valid: true, expires at: 1761602484336
+[debug] [2025-10-27T21:06:56.190Z] Checked if tokens are valid: true, expires at: 1761602484336
+[debug] [2025-10-27T21:06:56.191Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/platform-1895a/services/sqladmin.googleapis.com:enable [none]
+[debug] [2025-10-27T21:06:56.191Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/platform-1895a/services/sqladmin.googleapis.com:enable x-goog-quota-user=projects/platform-1895a
+[debug] [2025-10-27T21:06:56.199Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/platform-1895a/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-10-27T21:06:56.200Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/platform-1895a/services/firebasedataconnect.googleapis.com [omitted]
+[warn] !  dataconnect: missing required API firebasedataconnect.googleapis.com. Enabling now... 
+[debug] [2025-10-27T21:06:56.201Z] Checked if tokens are valid: true, expires at: 1761602484336
+[debug] [2025-10-27T21:06:56.201Z] Checked if tokens are valid: true, expires at: 1761602484336
+[debug] [2025-10-27T21:06:56.202Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/platform-1895a/services/firebasedataconnect.googleapis.com:enable [none]
+[debug] [2025-10-27T21:06:56.203Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/platform-1895a/services/firebasedataconnect.googleapis.com:enable x-goog-quota-user=projects/platform-1895a
+[debug] [2025-10-27T21:06:57.070Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/platform-1895a/services/sqladmin.googleapis.com:enable 200
+[debug] [2025-10-27T21:06:57.071Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/platform-1895a/services/sqladmin.googleapis.com:enable [omitted]
+[debug] [2025-10-27T21:06:58.200Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/platform-1895a/services/firebasedataconnect.googleapis.com:enable 200
+[debug] [2025-10-27T21:06:58.201Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/platform-1895a/services/firebasedataconnect.googleapis.com:enable [omitted]
+[debug] [2025-10-27T21:07:08.276Z] Checked if tokens are valid: true, expires at: 1761602484336
+[debug] [2025-10-27T21:07:08.276Z] Checked if tokens are valid: true, expires at: 1761602484336
+[debug] [2025-10-27T21:07:08.277Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/platform-1895a/locations/-/services [none]
+[debug] [2025-10-27T21:07:15.690Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/platform-1895a/locations/-/services 200
+[debug] [2025-10-27T21:07:15.691Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/platform-1895a/locations/-/services {}
+[info] i  : ensuring required API cloudaicompanion.googleapis.com is enabled... 
+[debug] [2025-10-27T21:08:14.649Z] Checked if tokens are valid: true, expires at: 1761602484336
+[debug] [2025-10-27T21:08:14.649Z] Checked if tokens are valid: true, expires at: 1761602484336
+[debug] [2025-10-27T21:08:14.650Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/platform-1895a/services/cloudaicompanion.googleapis.com [none]
+[debug] [2025-10-27T21:08:14.650Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/platform-1895a/services/cloudaicompanion.googleapis.com x-goog-quota-user=projects/platform-1895a
+[debug] [2025-10-27T21:08:17.036Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/platform-1895a/services/cloudaicompanion.googleapis.com 200
+[debug] [2025-10-27T21:08:17.036Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/platform-1895a/services/cloudaicompanion.googleapis.com [omitted]
+[info] +  : required API cloudaicompanion.googleapis.com is enabled 
